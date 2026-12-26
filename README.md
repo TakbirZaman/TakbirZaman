@@ -2,7 +2,7 @@
 
 # Takbir Zaman Bhuiyan
 
-**Full-Stack Developer · AI Automation Engineer**
+**Data & Business Analyst · Full-Stack & AI Automation Developer**
 
 📍 Dhaka, Bangladesh
 
@@ -12,9 +12,17 @@
 
 ---
 
-I build products end to end — web applications, AI-integrated systems, and automation pipelines that keep running after handover. My work spans e-commerce, HRMS SaaS, RAG assistants, and n8n workflows running unsupervised for real clients.
+I turn data into decisions and ship the tools that put them to work. I clean and model data in Python, R, and SQL, build full-stack products with React, Next.js, and FastAPI, and run n8n + LLM automations for real clients.
 
-## Featured Work
+## Data & Analytics
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **[Customer Churn Predictor](https://github.com/TakbirZaman/Customer-Churn-Predictor)** | Churn scoring app for analysts: batch scoring, customer segmentation, risk charts, prioritised account exports, and feature-sensitivity explanations. | Python · scikit-learn |
+| **[RidePriceBD](https://github.com/TakbirZaman/RidePriceBD)** | Dhaka ride-fare estimator across 76+ locations, pairing a regression model with rush-hour, late-night, and rain adjustments. | Python · Flask · scikit-learn |
+| **[Loan Approval Data Preprocessing](https://github.com/TakbirZaman/Loan-Approval-Analysis-Data-Cleaning-in-R-language)** | 201-record loan dataset prepared for modelling with imputation, IQR outlier capping, encoding, normalisation, and oversampling. | R · Statistics |
+
+## Full-Stack & AI Automation
 
 | Project | What it is | Stack |
 | --- | --- | --- |
@@ -22,23 +30,24 @@ I build products end to end — web applications, AI-integrated systems, and aut
 | **[Attendly](https://github.com/TakbirZaman/Attendly-Workforce-Payroll-OS)** | Multi-tenant HRMS SaaS for attendance, leave, payroll, overtime, and billing. Schema-per-tenant isolation makes cross-tenant leaks structurally impossible. | FastAPI · PostgreSQL · Docker |
 | **[DocuMind](https://github.com/TakbirZaman/DocuMind)** | Chat with your PDFs — a RAG pipeline with streaming answers. | TypeScript · RAG · LLMs |
 | **[Automation-workflows](https://github.com/TakbirZaman/Automation-workflows)** | Production n8n pipelines: Messenger AI agent with memory, Gemini Vision auto-responder, Gmail HR screening, and a Telegram job-alert bot with custom ranking. | n8n · Gemini · LLMs |
-| **[RidePriceBD](https://github.com/TakbirZaman/RidePriceBD)** | Dhaka ride-fare estimator powered by a regression model, with client-side inference for zero-latency predictions across 76+ locations. | Python · scikit-learn · HTML/JS |
+| **[hookdesk](https://github.com/TakbirZaman/hook-desk)** | Webhook gateway with HMAC-SHA256 verification, replay protection, retries with backoff, and a dead-letter queue. | Python · FastAPI · SQLite |
 | **[Construction-Tracker](https://github.com/TakbirZaman/Construction-Tracker)** | Construction project ERP built during my internship — React front end, Express API, PostgreSQL with Drizzle ORM, deployed on Render. | React · Node.js · PostgreSQL |
-| **[Task-Manager](https://github.com/TakbirZaman/Task-Manager)** | Task manager with JWT auth, per-user isolation, filtering, sorting, and CSV export. | React 19 · Express · PostgreSQL |
 | **[CV-Scanner](https://github.com/TakbirZaman/CV-Scanner)** | AI recruitment SaaS with four-level RBAC, JWT + refresh-token rotation, email verification, and multi-tenant orgs. | FastAPI · TypeScript · Redis |
+| **[Task-Manager](https://github.com/TakbirZaman/Task-Manager)** | Task manager with JWT auth, per-user isolation, filtering, sorting, and CSV export. | React 19 · Express · PostgreSQL |
 
 ## Stack
 
-- **Frontend** — React, Next.js, TypeScript
+- **Data & Analytics** — Python (pandas, NumPy, scikit-learn), R, SQL, Power BI, Tableau, EDA, statistics
+- **Frontend** — React, Next.js, TypeScript, Tailwind CSS
 - **Backend** — Node.js, Express, FastAPI, Flask, ASP.NET Core
-- **Data** — PostgreSQL, MongoDB, Redis
+- **Data stores** — PostgreSQL, MongoDB, Redis, SQLite
 - **AI & Automation** — LLMs, RAG pipelines, n8n, Gemini, OpenRouter, prompt engineering
 - **Infra & Tooling** — Docker, GitHub Actions, Vercel, Render
 - **Also** — C++17 (Qt 6), C#/.NET
 
 ## How I Work
 
-Requirements → architecture → development → testing → deployment → production.
+Requirements → analysis → architecture → development → testing → deployment → production.
 
 ---
 
