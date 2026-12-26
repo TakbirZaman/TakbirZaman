@@ -1,42 +1,47 @@
+<div align="center">
+
 # Takbir Zaman Bhuiyan
 
-Full-Stack Developer and AI Automation Engineer based in Dhaka, Bangladesh.
+**Full-Stack Developer · AI Automation Engineer**
 
-I take products from idea to production — web applications, intelligent automation pipelines, and AI-integrated systems. My work spans e-commerce platforms, HRMS SaaS, RAG chatbots, and n8n workflows that run unsupervised for real clients.
+📍 Dhaka, Bangladesh
 
-- 🌐 **Portfolio:** https://takbirzamanbhuiyan-portfolio.vercel.app
-- 💼 **LinkedIn:** https://www.linkedin.com/in/takbir-zaman-bhuiyan/
-- 🛠 **Stack:** React · Next.js · FastAPI · PostgreSQL · Docker · n8n · LLMs · RAG
+[Portfolio](https://takbirzamanbhuiyan-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/takbir-zaman-bhuiyan/) · [GitHub](https://github.com/TakbirZaman)
+
+</div>
 
 ---
+
+I build products end to end — web applications, AI-integrated systems, and automation pipelines that keep running after handover. My work spans e-commerce, HRMS SaaS, RAG assistants, and n8n workflows running unsupervised for real clients.
 
 ## Featured Work
 
-- **[TechCommerce](https://github.com/TakbirZaman/TechCommerce)** — Full-stack e-commerce platform with an **AI product advisor**, PC Builder with real-time compatibility checking, and a complete admin panel. Built end-to-end with FastAPI, Next.js 14, and TypeScript — from database design to live deployment.
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **[TechCommerce](https://github.com/TakbirZaman/TechCommerce)** | E-commerce platform with an AI product advisor, PC Builder with real-time compatibility checks, and a full admin panel. | FastAPI · Next.js · TypeScript · PostgreSQL |
+| **[Attendly](https://github.com/TakbirZaman/Attendly-Workforce-Payroll-OS)** | Multi-tenant HRMS SaaS for attendance, leave, payroll, overtime, and billing. Schema-per-tenant isolation makes cross-tenant leaks structurally impossible. | FastAPI · PostgreSQL · Docker |
+| **[DocuMind](https://github.com/TakbirZaman/DocuMind)** | Chat with your PDFs — a RAG pipeline with streaming answers. | TypeScript · RAG · LLMs |
+| **[Automation-workflows](https://github.com/TakbirZaman/Automation-workflows)** | Production n8n pipelines: Messenger AI agent with memory, Gemini Vision auto-responder, Gmail HR screening, and a Telegram job-alert bot with custom ranking. | n8n · Gemini · LLMs |
+| **[RidePriceBD](https://github.com/TakbirZaman/RidePriceBD)** | Dhaka ride-fare estimator powered by a regression model, with client-side inference for zero-latency predictions across 76+ locations. | Python · scikit-learn · HTML/JS |
+| **[Construction-Tracker](https://github.com/TakbirZaman/Construction-Tracker)** | Construction project ERP built during my internship — React front end, Express API, PostgreSQL with Drizzle ORM, deployed on Render. | React · Node.js · PostgreSQL |
+| **[Task-Manager](https://github.com/TakbirZaman/Task-Manager)** | Task manager with JWT auth, per-user isolation, filtering, sorting, and CSV export. | React 19 · Express · PostgreSQL |
+| **[CV-Scanner](https://github.com/TakbirZaman/CV-Scanner)** | AI recruitment SaaS with four-level RBAC, JWT + refresh-token rotation, email verification, and multi-tenant orgs. | FastAPI · TypeScript · Redis |
 
-- **[RidePrice BD](https://github.com/TakbirZaman/RidePriceBD)** — Dhaka ride fare estimator powered by a **regression ML model** with feature engineering. Includes a client-side inference engine for **zero-latency predictions** across 76+ locations — no server round trip needed.
+## Stack
 
-- **[Task Manager](https://github.com/TakbirZaman/Task-Manager)** — Production-grade task management app with **JWT authentication**, per-user data isolation, filtering, sorting, and CSV export. Built with React 19, Express, raw PostgreSQL SQL, and Docker.
+- **Frontend** — React, Next.js, TypeScript
+- **Backend** — Node.js, Express, FastAPI, Flask, ASP.NET Core
+- **Data** — PostgreSQL, MongoDB, Redis
+- **AI & Automation** — LLMs, RAG pipelines, n8n, Gemini, OpenRouter, prompt engineering
+- **Infra & Tooling** — Docker, GitHub Actions, Vercel, Render
+- **Also** — C++17 (Qt 6), C#/.NET
 
-- **[AI Automation Workflows](https://github.com/TakbirZaman/Automation-workflows)** — A suite of production **n8n automation pipelines**: Messenger AI agent with persistent memory, Gemini Vision auto-responder, Gmail HR recruitment pipeline with AI scoring, and a Telegram job-alert bot with a custom ranking algorithm.
+## How I Work
 
-- **[RAG Chatbot](https://github.com/TakbirZaman/rag-chatbot)** — Chat with your PDFs using **TF-IDF cosine similarity retrieval** and Gemini LLM for context-grounded answers. Deployed live on Streamlit Cloud.
-
-- **[Attendly](https://github.com/TakbirZaman/Attendly-Workforce-Payroll-OS)** — **Multi-tenant HRMS SaaS** covering attendance, leave, payroll, overtime, and billing. Schema-per-tenant PostgreSQL isolation — cross-tenant data leaks are structurally impossible, not just guarded.
-
-- **[CV Scanner](https://github.com/TakbirZaman/CV-Scanner)** — **AI-powered recruitment SaaS** with four-level RBAC, full auth flow (JWT + refresh token rotation, email verification, invitation system), and multi-tenant org/team structure.
+Requirements → architecture → development → testing → deployment → production.
 
 ---
 
-## What I Do
-
-- **Full-stack development** — React, Next.js, Node.js, Express, FastAPI, Flask, PostgreSQL, MongoDB, Redis
-- **AI & LLM integration** — RAG pipelines, Gemini API, OpenRouter, prompt engineering, LLM-powered agents
-- **Automation** — n8n workflows, AI agents with memory, Gmail/Telegram pipelines, scheduled monitors, GitHub Actions CI/CD
-- **Systems & desktop** — Multithreaded C++17 (Qt 6, MFC, WPF/WinForms), ASP.NET Core, Docker
-
----
-
-*I don't just write code — I own the full lifecycle: requirements → architecture → development → testing → deployment → production.*
-
-*Two-time Dean's Award recipient · BSc CSE, AIUB (CGPA 3.76) · Cisco IT Essentials*
+<div align="center">
+  <sub>Two-time Dean's Award recipient · BSc CSE, AIUB (CGPA 3.76) · Cisco IT Essentials</sub>
+</div>
